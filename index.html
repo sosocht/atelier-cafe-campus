@@ -38,8 +38,10 @@ h2 small{display:block;font-size:1.2vw;color:var(--bleu);letter-spacing:.12em;te
 .rep div{background:#fff;border-radius:14px;padding:2.2vh 1vw;border-left:7px solid var(--c)}
 .rep b{display:block;font-size:2.2vw;color:var(--c)}.rep span{font-size:1.35vw;color:#444}
 .arb{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6vw;flex:1;align-content:center}
-.arb div{background:#fff;border-radius:16px;padding:2.6vh 1.6vw;border-left:8px solid var(--c)}
-.arb b{font-size:1.6vw;display:block;margin-bottom:.8vh}.arb span{font-size:1.2vw;color:#444;line-height:1.4}
+.arb div{display:flex;flex-direction:column;background:#fff;border-radius:16px;padding:2.6vh 1.6vw;border-left:8px solid var(--c)}
+.arb b{font-size:1.6vw;display:block;margin-bottom:.8vh}.arb span{font-size:1.2vw;color:#444;line-height:1.4;margin-bottom:1.6vh}
+.arb .kpi{display:flex;align-items:center;gap:.7vw;margin-top:auto;margin-bottom:0;padding-top:1.4vh;border-top:1px solid #e6e6e6;font-size:1.15vw;color:#222}
+.arb .kpi i{font-style:normal;background:var(--c);color:#fff;border-radius:999px;padding:.4vh .8vw;font-size:.95vw;font-weight:600;white-space:nowrap}
 .conc{margin-top:3vh;background:var(--ink);color:#fff;border-radius:14px;padding:2.2vh 2vw;font-size:1.45vw;font-weight:600}
 .src{font-size:.95vw;color:#888;margin-top:auto}
 </style></head><body>
@@ -101,10 +103,10 @@ h2 small{display:block;font-size:1.2vw;color:var(--bleu);letter-spacing:.12em;te
   <img class="iut" src="logo-iut.png" alt="IUT">
   <h2><small>4. Notre arbitrage</small>Réinvestir d'abord, rémunérer ensuite</h2>
   <div class="arb">
-    <div style="--c:var(--vert)"><b>50 % réinvestis</b><span>Le café grandit sans emprunter : moins d'intérêts à payer à la banque demain.</span></div>
-    <div style="--c:var(--bleu)"><b>25 % pour les salariés</b><span>Ils font le service : une prime les fidélise et garde la qualité.</span></div>
-    <div style="--c:var(--orange)"><b>15 % pour les étudiants</b><span>C'est un café étudiant : des prix bas font revenir les clients.</span></div>
-    <div style="--c:var(--violet)"><b>10 % pour les associés</b><span>Ils sont rémunérés, mais le but n'est pas le profit maximal.</span></div>
+    <div style="--c:var(--vert)"><b>50 % réinvestis</b><span>Le café grandit sans emprunter : moins d'intérêts à payer à la banque demain.</span><p class="kpi"><i>KPI valeur</i>chiffre d'affaires mensuel</p></div>
+    <div style="--c:var(--bleu)"><b>25 % pour les salariés</b><span>Ils font le service : une prime les fidélise et garde la qualité.</span><p class="kpi"><i>KPI qualité</i>satisfaction client (NPS, de 0 à 10)</p></div>
+    <div style="--c:var(--orange)"><b>15 % pour les étudiants</b><span>C'est un café étudiant : des prix bas font revenir les clients.</span><p class="kpi"><i>KPI usage</i>nombre de clients étudiants par jour</p></div>
+    <div style="--c:var(--violet)"><b>10 % pour les associés</b><span>Ils sont rémunérés, mais le but n'est pas le profit maximal.</span><p class="kpi"><i>KPI valeur</i>résultat de l'année suivante</p></div>
   </div>
   <span class="num">4 / 4</span>
 </section>
