@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Café Campus : qui reçoit la richesse ?</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--bleu:#2563eb;--vert:#16a34a;--orange:#ea7a12;--violet:#7c3aed;--rouge:#dc2626;--fond:#f6f4ef}
+*{box-sizing:border-box}html,body{margin:0;background:var(--fond);font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink)}
+body{scroll-snap-type:y mandatory;overflow-y:scroll;height:100vh}
+section{height:100vh;scroll-snap-align:start;position:relative;padding:5vh 6vw 6vh;display:flex;flex-direction:column}
+.iut{position:absolute;top:3vh;right:2.5vw;height:5vh;background:#fff;padding:.6vh .8vw;border-radius:8px}
+.num{position:absolute;bottom:2.5vh;right:2.5vw;font-size:1.1vw;font-weight:600;color:#888}
+h1{font-size:4.6vw;margin:0 0 1vh;line-height:1.05}h2{font-size:3vw;margin:0 0 3vh;line-height:1.1}
+h2 small{display:block;font-size:1.2vw;color:var(--bleu);letter-spacing:.12em;text-transform:uppercase;margin-bottom:1vh}
+.cover{justify-content:center;background:var(--ink);color:#fff}.cover p{font-size:1.6vw;opacity:.85;margin:0}
+.cover .res{color:#93c5fd;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:1.1vw;margin-top:6vh}
+.pp{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6vw;flex:1;align-content:center}
+.carte{background:#fff;border-radius:18px;padding:3vh 1.4vw;border-top:8px solid var(--c);display:flex;flex-direction:column;gap:1.2vh}
+.carte .ic{width:4.2vw;height:4.2vw;border-radius:50%;background:var(--c);display:grid;place-items:center}
+.carte .ic svg{width:2.4vw;height:2.4vw;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.carte b{font-size:1.7vw}.carte span{font-size:1.15vw;color:#555}.carte .m{font-size:2.4vw;font-weight:800;color:var(--c)}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:2vw;flex:1;align-content:center}
+.f{background:#fff;border-radius:18px;padding:3.5vh 2vw}
+.f .t{font-size:1.4vw;font-weight:800;color:var(--bleu);text-transform:uppercase;letter-spacing:.08em}
+.f .eq{font-size:1.5vw;margin:1.5vh 0;color:#444}.f .r{font-size:4.2vw;font-weight:800}
+.f .ph{font-size:1.2vw;color:#555;margin-top:1vh}
+.mil{flex:1;display:flex;flex-direction:column;justify-content:center}
+.camb{display:grid;grid-template-columns:auto auto 1fr;gap:2.5vw;align-items:center}
+.pie{width:44vh;height:44vh;border-radius:50%;background:conic-gradient(var(--bleu) 0 57.1%,var(--orange) 57.1% 65.7%,var(--violet) 65.7% 71.4%,var(--vert) 71.4% 100%);display:grid;place-items:center}
+.trou{width:21vh;height:21vh;border-radius:50%;background:var(--fond);display:grid;place-items:center;text-align:center;font-weight:800;font-size:1.5vw;line-height:1.1;align-content:center}
+.trou small{display:block;font-size:.85vw;font-weight:600;color:#666}
+.pleg{display:flex;flex-direction:column;gap:1.6vh;font-size:1.3vw}
+.pleg i{display:inline-block;width:1.1vw;height:1.1vw;border-radius:3px;margin-right:.6vw;vertical-align:-.1vw}
+.droite .rep{grid-template-columns:1fr 1fr}
+.barre{display:flex;height:14vh;border-radius:12px;overflow:hidden;margin:1vh 0 1.5vh}
+.barre div{display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.25vw;text-align:center;line-height:1.1}
+.leg{font-size:1.3vw;color:#555;margin-bottom:1.5vh;font-weight:600}
+.rep{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2vw}
+.rep div{background:#fff;border-radius:14px;padding:2.2vh 1vw;border-left:7px solid var(--c)}
+.rep b{display:block;font-size:2.2vw;color:var(--c)}.rep span{font-size:1.35vw;color:#444}
+.arb{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6vw;flex:1;align-content:center}
+.arb div{background:#fff;border-radius:16px;padding:2.6vh 1.6vw;border-left:8px solid var(--c)}
+.arb b{font-size:1.6vw;display:block;margin-bottom:.8vh}.arb span{font-size:1.2vw;color:#444;line-height:1.4}
+.conc{margin-top:3vh;background:var(--ink);color:#fff;border-radius:14px;padding:2.2vh 2vw;font-size:1.45vw;font-weight:600}
+.src{font-size:.95vw;color:#888;margin-top:auto}
+</style></head><body>
+
+<section class="cover" id="s0">
+  <img class="iut" src="logo-iut.png" alt="IUT">
+  <h1>Café Campus :<br>qui reçoit la richesse ?</h1>
+  <p>Un café étudiant partage la valeur qu'il crée</p>
+  <div class="res">Atelier 1B · Business model 2 · M. Ryckebusch · 02/12/2026</div>
+  <p style="font-size:1.3vw;margin-top:1.2vh">Romane Da Silva, Yoan Bailleul &amp; Sofian Chtioui</p>
+</section>
+
+<section id="s1">
+  <img class="iut" src="logo-iut.png" alt="IUT">
+  <h2><small>1. Les parties prenantes</small>Quatre acteurs se partagent la richesse</h2>
+  <div class="pp">
+    <div class="carte" style="--c:var(--bleu)"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg></div><b>Salariés</b><span>salaires et cotisations</span><div class="m">40 000 €</div></div>
+    <div class="carte" style="--c:var(--orange)"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6M5 10v9M10 10v9M14 10v9M19 10v9M3 21h18"/></svg></div><b>État</b><span>impôts</span><div class="m">6 000 €</div></div>
+    <div class="carte" style="--c:var(--violet)"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg></div><b>Banque</b><span>intérêts de l'emprunt</span><div class="m">4 000 €</div></div>
+    <div class="carte" style="--c:var(--vert)"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10H4z"/><path d="M10 20v-6h4v6"/></svg></div><b>Café et associés</b><span>le résultat</span><div class="m">20 000 €</div></div>
+  </div>
+  <div class="src">Les fournisseurs reçoivent les 50 000 € d'achats externes : ils ne font pas partie de la valeur ajoutée du café.</div>
+  <span class="num">1 / 4</span>
+</section>
+
+<section id="s2">
+  <img class="iut" src="logo-iut.png" alt="IUT">
+  <h2><small>2. Valeur ajoutée et résultat</small>Le café crée 70 000 € de richesse</h2>
+  <div class="calc">
+    <div class="f"><div class="t">Valeur ajoutée</div><div class="eq">CA − achats externes<br>120 000 − 50 000</div><div class="r" style="color:var(--bleu)">70 000 €</div><div class="ph">La richesse créée par le café lui-même, une fois ses fournisseurs payés.</div></div>
+    <div class="f"><div class="t" style="color:var(--vert)">Résultat</div><div class="eq">VA − salaires − impôts − intérêts<br>70 000 − 40 000 − 6 000 − 4 000</div><div class="r" style="color:var(--vert)">20 000 €</div><div class="ph">Ce qui reste au café après avoir payé tout le monde.</div></div>
+  </div>
+  <span class="num">2 / 4</span>
+</section>
+
+<section id="s3">
+  <img class="iut" src="logo-iut.png" alt="IUT">
+  <h2><small>3. Le partage</small>Qui reçoit quoi sur les 70 000 € ?</h2>
+  <div class="mil"><div class="camb">
+    <div class="pie"><div class="trou">70 000 €<small>valeur ajoutée</small></div></div>
+    <div class="pleg">
+      <div><i style="background:var(--bleu)"></i><b>Salariés</b> 40 000 € · 57 %</div>
+      <div><i style="background:var(--orange)"></i><b>État</b> 6 000 € · 9 %</div>
+      <div><i style="background:var(--violet)"></i><b>Banque</b> 4 000 € · 6 %</div>
+      <div><i style="background:var(--vert)"></i><b>Résultat</b> 20 000 € · 29 %</div>
+    </div>
+    <div class="droite"><div class="leg">Les 20 000 € de résultat : notre choix (pas de formule imposée)</div>
+    <div class="rep">
+      <div style="--c:var(--vert)"><b>10 000 €</b><span>réinvestis : machine, travaux, stock</span></div>
+      <div style="--c:var(--bleu)"><b>5 000 €</b><span>prime aux salariés</span></div>
+      <div style="--c:var(--orange)"><b>3 000 €</b><span>prix réduits pour les étudiants</span></div>
+      <div style="--c:var(--violet)"><b>2 000 €</b><span>dividendes aux associés</span></div>
+    </div></div>
+  </div></div>
+  <span class="num">3 / 4</span>
+</section>
+
+<section id="s4">
+  <img class="iut" src="logo-iut.png" alt="IUT">
+  <h2><small>4. Notre arbitrage</small>Réinvestir d'abord, rémunérer ensuite</h2>
+  <div class="arb">
+    <div style="--c:var(--vert)"><b>50 % réinvestis</b><span>Le café grandit sans emprunter : moins d'intérêts à payer à la banque demain.</span></div>
+    <div style="--c:var(--bleu)"><b>25 % pour les salariés</b><span>Ils font le service : une prime les fidélise et garde la qualité.</span></div>
+    <div style="--c:var(--orange)"><b>15 % pour les étudiants</b><span>C'est un café étudiant : des prix bas font revenir les clients.</span></div>
+    <div style="--c:var(--violet)"><b>10 % pour les associés</b><span>Ils sont rémunérés, mais le but n'est pas le profit maximal.</span></div>
+  </div>
+  <span class="num">4 / 4</span>
+</section>
+
+<script>
+const s=[...document.querySelectorAll('section')];let i=0;
+function go(n){i=Math.max(0,Math.min(s.length-1,n));s[i].scrollIntoView({behavior:'smooth'})}
+addEventListener('keydown',e=>{if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(i+1)}if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(i-1)}});
+new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)i=s.indexOf(x.target)}),{threshold:.6}).observe&&s.forEach(x=>new IntersectionObserver(es=>es.forEach(y=>{if(y.isIntersecting)i=s.indexOf(y.target)}),{threshold:.6}).observe(x));
+</script>
+</body></html>
